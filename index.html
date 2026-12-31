@@ -14,64 +14,61 @@
 :root.dark{--bg:#101218;--ink:#f6f6f9;--sub:#b8bece;--blue:#9caeff;--line:#353946;--tint:#202a4b;--card:#191c24;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:25px}
-body{margin:auto;width:min(89%,1160px);background:var(--bg);color:var(--ink);font:16px/1.6 'DM Sans',Arial,sans-serif}
+body{margin:auto;width:min(89%,1040px);background:var(--bg);color:var(--ink);font:16px/1.6 'DM Sans',Arial,sans-serif}
 button,a{color:inherit;font:inherit;cursor:pointer;text-decoration:none}
 button{border:none;background:none;padding:0}
 a:hover,button:hover,h3 span,b,em,strong{color:var(--blue)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
 header,nav,.links,.label,.filters,footer,.readout,.brand{display:flex;align-items:center;gap:24px}
 header,footer,.label,.readout{justify-content:space-between}
-header{height:86px;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
+header{height:78px;font-size:14px;font-weight:500}nav{margin-left:auto;color:var(--sub)}
 .brand{font-size:21px;font-weight:700;letter-spacing:-1px;gap:10px}
 .brand svg{width:38px;color:var(--blue)}
-#theme{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;font-size:21px;line-height:1}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:4%;align-items:center;padding:clamp(65px,7vw,105px) 0}
+#theme{width:36px;height:36px;font-size:21px;line-height:1}
+.hero{display:grid;grid-template-columns:1fr 1.08fr;gap:4%;align-items:center;padding:clamp(65px,7vw,105px) 0}
 h1,h2,h3,p,figure{margin:0}
 h1,h2,h3{line-height:1.08;letter-spacing:-.055em;font-weight:600}
-h1{font-size:clamp(52px,7.45vw,100px);margin:19px 0 23px;letter-spacing:-.078em}
+h1{font-size:clamp(52px,6.8vw,80px);margin:19px 0 23px;letter-spacing:-.07em}
 h2{font-size:clamp(35px,4vw,54px)}
 h3{font-size:24px;letter-spacing:-.036em;line-height:1.2}
 p{color:var(--sub);margin-top:12px;max-width:65ch}
 .hero p{font-size:clamp(17px,1.48vw,20px);max-width:46ch;line-height:1.55}
 small,.readout,.label>span{font:500 12px/1.5 var(--mono);color:var(--blue);letter-spacing:.04em;text-transform:uppercase}
 .links{margin-top:30px;flex-wrap:wrap;font-size:15px;font-weight:600;gap:20px}
-.primary{background:var(--blue);color:var(--bg);padding:12px 19px;border-radius:7px}
-.primary:hover{color:var(--bg);filter:brightness(1.15)}
-figure{min-width:0}
-canvas{display:block;width:100%;aspect-ratio:1.53;background:radial-gradient(circle,color-mix(in srgb,var(--blue) 17%,transparent) .8px,transparent 1px) center/17px 17px}
-.readout{border-top:1px solid var(--line);padding-top:12px;gap:5px;color:var(--sub);font-size:11px}
-.readout button{color:var(--blue);text-transform:uppercase;letter-spacing:inherit;padding:6px}
+.links a,#more{color:var(--blue);font-weight:500}
+.links a:hover,#more:hover{text-decoration:underline;text-underline-offset:4px}
+figure{min-width:0;position:relative}
+canvas{display:block;width:100%;aspect-ratio:1.53}
+.readout{justify-content:flex-end;font-size:11px}
+.readout button{color:var(--sub);padding:6px;text-transform:none}
+.readout button:hover{color:var(--blue)}
 section,footer{border-top:1px solid var(--line);padding:48px 0 74px}
-.label{margin-bottom:32px}
-.filters{gap:7px;flex-wrap:wrap;margin-bottom:25px}
-.filters button{font-size:14px;padding:7px 15px;border:1px solid var(--line);border-radius:30px}
-.filters button:hover{border-color:var(--blue)}
-.filters [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid,.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.grid article,.courses article{padding:28px;border:1px solid var(--line);border-radius:15px;background:var(--card)}
-article[hidden]{display:none}
-.grid article:has(a:hover){border-color:var(--blue)}
-.grid h3,.courses h3{margin-top:11px}
-.grid h3 a{display:flex;justify-content:space-between;gap:12px}
-.chart,.cli{margin:-19px -19px 24px;border-radius:9px;height:146px;background:var(--tint);display:flex;flex-direction:column;justify-content:center;padding:0 7%;font:500 14px/2 var(--mono);color:var(--blue)}
-.chart div{display:flex;align-items:center;gap:10px}
-.chart i{height:16px;background:repeating-linear-gradient(90deg,var(--blue) 0 calc(6.667% - 2px),transparent calc(6.667% - 2px) 6.667%)}
-.chart div:first-child i{background-size:214.286% 100%}
-.cli{display:block;background:#18213d;color:#f2f4ff;padding-top:44px}
-.cli b,.cli em{color:#9ff0cf}
-.role{display:grid;grid-template-columns:24% auto;border-top:1px solid var(--line);padding:29px 0}
-.role small{padding-top:4px}
-strong{display:block;font-size:15px;font-weight:500;margin-top:8px}
-.courses article{background:var(--tint);border:0}
-.courses h3{max-width:29ch}
-#contact a{font-size:clamp(24px,5vw,60px);letter-spacing:-.05em;color:var(--blue)}
+.label{margin-bottom:25px}
+.label>span,small{color:var(--sub);text-transform:none;letter-spacing:0}
+h2{font-size:36px;font-weight:500}
+h3{font-size:21px;font-weight:500;letter-spacing:-.025em}
+.filters{flex-wrap:wrap;gap:8px 22px;margin-bottom:15px}
+.filters button{font-size:14px;color:var(--sub);padding:5px 0;border-bottom:2px solid transparent}
+.filters button:hover,.filters [aria-pressed=true]{color:var(--blue)}
+.filters [aria-pressed=true]{border-color:currentColor}
+.grid article,.courses article,.role{display:grid;grid-template-columns:26% 1fr;gap:0 20px;padding:24px 0;border-top:1px solid var(--line)}
+.grid article[hidden]{display:none}
+.grid small,.courses small,.role small{padding-top:4px}
+.grid p,.courses p{grid-column:2}
+.grid p,.role p,.courses p{font-size:15px;margin-top:6px}
+.grid h3 span{font-size:17px}
+strong{display:block;color:var(--blue);font-size:15px;font-weight:400;margin-top:6px}
+#more{padding:12px 0;margin-top:5px}
+.education{margin:0 0 32px}
+#toolkit h2{font-size:23px;letter-spacing:-.03em}
+#contact a{font-size:clamp(24px,4vw,46px);letter-spacing:-.04em;color:var(--blue)}
 footer{padding:26px 0;font-size:14px;flex-wrap:wrap}
 @media(max-width:820px){
-.hero{grid-template-columns:1fr;gap:40px;padding:48px 0}
+.hero{grid-template-columns:1fr;gap:22px;padding:38px 0}
 figure{width:min(100%,480px);margin:auto}
 .hero p{max-width:56ch}
 h1{font-size:clamp(49px,12vw,78px)}
-.grid,.courses{grid-template-columns:1fr}
+.grid article,.courses article,.role{display:block}article small{display:block;margin-bottom:7px}
 header{height:auto;padding:18px 0;gap:14px;flex-wrap:wrap}
 nav{gap:16px;font-size:14px;flex-wrap:wrap}
 .role{grid-template-columns:1fr;gap:10px}
@@ -79,41 +76,40 @@ section{padding:35px 0 48px}
 }
 @media(max-width:540px){
 header{display:grid;grid-template-columns:1fr auto}
-nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:6px}
+nav{margin:0;grid-row:2;grid-column:1/-1;justify-content:space-between;gap:6px}
 .label{gap:6px}
 .label>span{font-size:10px}
-.cli,.chart{font-size:12px;padding-inline:5%}
+
 .links{gap:14px;font-size:14px}
-.filters button{padding:7px 12px}
+.filters{gap:5px 15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body id="top">
-<header><a class="brand" href="#top" aria-label="Aylin Kirbas home"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M1 19H11L17 3L24 33L30 19H41" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" fill="none"/></svg>AK</a>
+<header><a class="brand" href="#top" aria-label="Aylin Kirbas home"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M1 19H11L17 3L24 33L30 19H41" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" fill="none"/></svg></a>
 <nav><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button></header>
 <main>
 <div class="hero"><div>
-<small>Ohio State University &nbsp; / &nbsp; ECE ’28</small>
+
 <h1>Aylin Kirbas<b>.</b></h1>
-<p>I study Electrical &amp; Computer Engineering at Ohio State, with a minor in Geographic Information Science.</p>
-<p>I like finding out why systems slow down. Lately, I’ve been testing how traffic patterns affect hardware buffers and building tools to catch performance issues in GPU code.</p>
-<div class="links"><a class="primary" href="#projects">See my work ↓</a><a href="https://github.com/kirbasaylin">GitHub ↗</a><a href="https://www.linkedin.com/in/aylin-kirbas">LinkedIn ↗</a></div>
+<p>I’m an Electrical &amp; Computer Engineering student at Ohio State. I build hardware, study GPU performance and teach C++ and microcontrollers.</p>
+<div class="links"><a href="mailto:kirbas.2@osu.edu">Email ↗</a><a href="https://github.com/kirbasaylin">GitHub ↗</a><a href="https://www.linkedin.com/in/aylin-kirbas">LinkedIn ↗</a></div>
 </div>
-<figure><canvas width="960" height="628" aria-label="An interactive line drawing of overlapping waves"></canvas><figcaption class="readout"><span>Fig. 01 &nbsp; / &nbsp; <span id="signal">Wave field</span></span><button id="wave">Change signal ↻</button></figcaption></figure>
+<figure><canvas width="960" height="628" aria-label="An interactive line drawing of overlapping waves"></canvas><figcaption class="readout"><button id="wave" title="Change signal" aria-label="Change signal"><span id="signal">Wave field</span> ↻</button></figcaption></figure>
 </div>
-<section id="projects"><div class="label"><h2>Projects</h2><span id="count" aria-live="polite">18 projects</span></div>
+<section id="projects"><div class="label"><h2>Projects</h2><span id="count" aria-live="polite">18</span></div>
 <div class="filters" aria-label="Filter projects" role="group" hidden style="display:none">
 <button aria-pressed="true">All</button><button>Systems</button><button>Hardware</button><button>Controls</button><button>AI &amp; apps</button><button>Security</button>
 </div>
 <div class="grid">
 <article data-group="Systems">
-<div class="chart" aria-hidden="true"><div>Shuffled<i style="width:28%"></i>7</div><div>Bursty<i style="width:60%"></i>15</div></div><small>Python · Simulation</small>
+<small>Python · Simulation</small>
 <h3><a href="https://github.com/kirbasaylin/fifo-trace-study">FIFO depth vs. test traffic <span aria-hidden="true">↗</span></a></h3><p>I tested 6,336 configurations of a streaming pipeline. Seven buffer entries kept all 20 random shuffles within 1% of their best runtime. A bursty order of the same jobs needed 15.</p>
 </article>
 <article data-group="Systems">
-<div class="cli" aria-hidden="true"><b>$</b> perfforge train.py<br><em>↳</em> GPU performance analysis</div><small>Python · PyTorch</small>
+<small>Python · PyTorch</small>
 <h3><a href="https://github.com/kirbasaylin/PerfForge">PerfForge <span aria-hidden="true">↗</span></a></h3><p>I built a command-line tool that reads PyTorch training code and flags 17 patterns that can slow GPU training, before you spend time on a run.</p>
 </article>
 <article data-group="Hardware">
@@ -182,14 +178,14 @@ nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:6px}
 </article>
 
 </div>
-<div class="links"><a href="https://github.com/kirbasaylin?tab=repositories">All repositories on GitHub ↗</a></div>
+<button id="more" hidden aria-expanded="false">Show all 18 projects ↓</button>
 </section>
 <section id="teaching"><div class="label"><h2>Teaching</h2><span>Ohio State</span></div>
 <div class="courses">
 <article><small>ECE 2560</small><h3>Introduction to Microcontroller-Based Systems</h3><p>Undergraduate Teaching Assistant</p></article>
 <article><small>CSE 1222</small><h3>Introduction to Programming in C++ for Engineers and Scientists</h3><p>Undergraduate Teaching Assistant</p></article>
 </div></section>
-<section id="experience"><div class="label"><h2>Experience</h2><span>Research &amp; industry</span></div>
+<section id="experience"><div class="label"><h2>Experience</h2></div>
 <article class="role"><small>Apr 2026 – Present</small><div><h3>Cognitive Systems Engineering Laboratory</h3><strong>Undergraduate Research Assistant · Ohio State</strong><p>I build and validate C++ and Python analysis tools with faculty and graduate researchers. I also use ArcGIS to turn spatial data into hotspot maps.</p></div></article>
 <article class="role"><small>Summer 2026</small><div><h3>Siemens Digital Industries Software</h3><strong>Software Developer Intern · Teamcenter</strong><p>I developed C++ and Python software for AI features in product development workflows and wrote automated tests on Linux.</p></div></article>
 <article class="role"><small>Jan – May 2026</small><div><h3>Parallax Advanced Research</h3><strong>Engineering SME Intern · Defense Innovation Unit</strong><p>I built a Python and SQL platform to compare more than 20 emerging technologies against mission requirements.</p></div></article>
@@ -198,7 +194,7 @@ nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:6px}
 <article class="role"><small>2023 – 2025</small><div><h3>Air Force Research Laboratory</h3><strong>Research Assistant · Ohio State</strong><p>I built a MySQL tracking system, automated data processing in Python and VBA, and created interactive dashboards.</p></div></article>
 
 </section>
-<section id="toolkit"><div class="label"><h2>Toolkit</h2></div>
+<section id="toolkit"><p class="education">The Ohio State University · Class of 2028<br>Electrical &amp; Computer Engineering · Geographic Information Science minor</p><h2>Tools &amp; languages</h2>
 <p>C, C++, Python, SQL, MATLAB, SystemVerilog, VHDL, Go, Swift, TypeScript</p>
 <p>Linux, Git, Docker, PyTorch, OpenCV, ArcGIS, Verilator, Icarus Verilog</p></section>
 <section id="contact"><div class="label"><h2>Get in touch</h2><span>Columbus, Ohio</span></div>
@@ -209,11 +205,22 @@ const $=s=>document.querySelector(s), root=document.documentElement;
 const filters=$('.filters'), cards=[...document.querySelectorAll('[data-group]')];
 filters.hidden=false;
 filters.style.display='flex';
-function filter(category){
+const more=$('#more');
+function filter(category,expand=false){
   for(const b of filters.children) b.setAttribute('aria-pressed',b.textContent===category);
-  for(const item of cards) item.hidden=category!=='All' && item.dataset.group!==category;
-  $('#count').textContent=cards.filter(c=>!c.hidden).length+' projects';
+  more.hidden=category!=='All';
+  more.setAttribute('aria-expanded',expand);
+  more.textContent=expand?'Show fewer ↑':'Show all '+cards.length+' projects ↓';
+  cards.forEach((item,i)=>item.hidden=category==='All'?(!expand && i>=4):item.dataset.group!==category);
+  $('#count').textContent=category==='All' && !expand?'4 of '+cards.length:cards.filter(c=>!c.hidden).length+' projects';
 }
+more.onclick=()=>{
+  const open=more.getAttribute('aria-expanded')==='true';
+  filter('All',!open);
+  if(open) $('#projects').scrollIntoView();
+  else cards[4].querySelector('a')?.focus({preventScroll:true});
+};
+filter('All');
 for(const b of filters.children) b.onclick=()=>filter(b.textContent);
 if(location.hash==='#security'){filter('Security');$('#projects').scrollIntoView()}
 const canvas=$('canvas'),ctx=canvas.getContext('2d');
